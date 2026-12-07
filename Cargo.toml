@@ -23,7 +23,7 @@ once_cell = "1.21"
 parking_lot = "0.13"
 pest = "2.8"
 pest_derive = "2.8"
-pretty_env_logger = "0.5"
+pretty_env_logger = "0.6"
 ranges = "0.4"
 sentry = { version = "0.46", default-features = false, features = ["tracing", "backtrace", "contexts", "panic", "reqwest", "rustls"] }
 futures-core = "0.3"
